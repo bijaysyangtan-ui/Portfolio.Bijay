@@ -1,0 +1,111 @@
+
+body {
+    background: #0a0a0a;
+    color: white;
+    font-family: Arial;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    background: #232f3e;
+}
+
+.logo{
+    font-size: 28px;
+    font-weight: bold;
+    color: #66fcf1;
+}
+
+nav ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+}
+
+nav ul li a {
+    cursor: pointer;
+    color: cyan;
+    font-weight: bold;
+}
+
+.cv-btn {
+    color: black;
+    background: cyan;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.section {
+    display: none;
+    padding: 80px;
+    justify-content: space-between;
+     align-items: center;
+}
+
+.section .content{
+     width: 50%;
+}
+
+.section h1{
+    font-size: 40px;
+}
+
+.section span{
+    color: aqua;
+}
+.section.active {
+    display: block;
+}
+
+.section h2 {
+    color: cyan;
+}
+
+.social-links a {
+    margin-right: 15px;
+    color: cyan;
+    text-decoration: none;
+}
+
+.contact-box {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+}
+
+.contact-box p {
+    font-size: 16px;
+}
+
+.btn-call, .btn-whatsapp, .btn-send {
+    display: block;
+    width: 100%;
+    text-align: center;
+    margin: 10px 0;
+    padding: 10px;
+    background: cyan;
+    color: black;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.btn-whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.email-btn {
+    background: cyan;
+    color: black;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+}
